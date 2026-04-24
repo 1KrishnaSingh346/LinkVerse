@@ -6,6 +6,12 @@ Instead of sharing multiple URLs, users can share a single profile link that con
 
 ---
 
+## Live Demo
+
+[View Live Application](https://linkverse-dev.vercel.app)
+
+---
+
 ## What this project does
 
 The goal of this project is to make link sharing simple and centralized.
