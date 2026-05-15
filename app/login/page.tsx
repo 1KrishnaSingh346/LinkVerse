@@ -118,7 +118,7 @@ export default function LoginPage() {
           <button
             type="submit"
             disabled={isLoading}
-            className="w-full flex items-center justify-center gap-2 bg-blue-600 text-white py-2.5 sm:py-3 rounded-lg border-2 border-black text-sm sm:text-base font-bold shadow-[4px_4px_0px_0px_black] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition disabled:opacity-60"
+            className="w-full flex items-center justify-center cursor-pointer gap-2 bg-blue-600 text-white py-2.5 sm:py-3 rounded-lg border-2 border-black text-sm sm:text-base font-bold shadow-[4px_4px_0px_0px_black] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition disabled:opacity-60"
           >
             {isLoading ? "Signing in..." : "Login"}
             <FaArrowRight />
@@ -136,7 +136,7 @@ export default function LoginPage() {
         <button
           onClick={loginWithGoogle}
           disabled={isLoading}
-          className="w-full flex items-center text-gray-700 justify-center gap-3 border-2 border-black rounded-lg py-2.5 sm:py-3 text-sm sm:text-base font-bold bg-white shadow-[4px_4px_0px_0px_black] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition disabled:opacity-60"
+          className="w-full flex items-center text-gray-700 cursor-pointer justify-center gap-3 border-2 border-black rounded-lg py-2.5 sm:py-3 text-sm sm:text-base font-bold bg-white shadow-[4px_4px_0px_0px_black] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition disabled:opacity-60"
         >
           <FcGoogle size={18} />
           Continue with Google
